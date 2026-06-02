@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background-color: #fce4ec; /* Ljusrosa */
+    margin: 20px;
+}
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+main {
+    background-color: white;
+    padding: 20px;
+    margin-top: 10px;
+}
+footer {
+    margin-top: 20px;
+}
